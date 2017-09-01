@@ -9,10 +9,10 @@ http :3000/signup first_name="yourname" email="youremail password="yourpassword"
 
 ### Endpoint for getting all cities belonging to a state:
 
-http GET :3000/states/New%20York/cities 
+http GET :3000/states/New%20York/cities page==1
 Authorization:'eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1c2VyX2lkIjo3MTgsImV4cCI6MTUwNDMwMjkyNX0.ysCBXoG0BtBLBBBpfXTSnz7TwJYJBu5bLXzueuclM4o'
 
-**Note: any state with a space must be replaced with a percent sign.**
+**Note: any state with a space must be replaced with a percent sign. Also, each page will return 50 results. You can just change the page number param to get the next data set**
 
 ### Endpoint for creating a visit:
 
